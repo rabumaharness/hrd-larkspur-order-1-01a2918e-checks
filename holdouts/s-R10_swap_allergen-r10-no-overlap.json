@@ -1,0 +1,34 @@
+{
+ "_by": {
+  "maker": "qwen",
+  "model": "or-qwen3.7-flash",
+  "mold_version": "1.0.0",
+  "provider": "openrouter",
+  "source": "model"
+ },
+ "id": "s-R10_swap_allergen-r10-no-overlap",
+ "row": {
+  "at": "2026-03-06T10:00+00:00",
+  "id": "r10-no-overlap",
+  "no": [
+   "refund",
+   "credit"
+  ],
+  "rule": "R10_swap_allergen",
+  "set": {
+   "order.delivered_at": "2026-03-06T17:00",
+   "order.id": "LKO-4",
+   "order.lines[0].allergens": [],
+   "subscription.allergens": [
+    "gluten"
+   ],
+   "ticket.order_id": "LKO-4",
+   "ticket.text": "Please swap my satay for a veggie option, no allergens involved.",
+   "ticket.ticket_id": "LK-4"
+  },
+  "text": "Please swap my satay for a veggie option, no allergens involved."
+ },
+ "rules": [
+  "R10_swap_allergen"
+ ]
+}

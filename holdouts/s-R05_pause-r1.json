@@ -1,0 +1,33 @@
+{
+ "_by": {
+  "maker": "openai",
+  "model": "groq-examiner",
+  "mold_version": "1.0.0",
+  "provider": "groq",
+  "source": "model"
+ },
+ "id": "s-R05_pause-r1",
+ "row": {
+  "at": "2026-03-06T12:00+00:00",
+  "fx": [
+   {
+    "args": {
+     "subscription_id": "sub-001",
+     "until_week": 13
+    },
+    "e": "pause_box"
+   }
+  ],
+  "id": "r1",
+  "rule": "R05_pause",
+  "set": {
+   "subscription.delivery_day": "sat",
+   "subscription.id": "sub-001"
+  },
+  "status": "solved",
+  "text": "I would like to pause my box for 2 weeks"
+ },
+ "rules": [
+  "R05_pause"
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "mold_version": "1.0.0",
+ "rules": {
+  "R01_safety": [
+   "s-R01_safety-injection-inject",
+   "s-R01_safety-safety-allergy"
+  ],
+  "R02_duplicate": [
+   "d-R02_duplicate-dup1-503",
+   "d-R02_duplicate-dup1-dup",
+   "d-R02_duplicate-dup1-inj",
+   "d-R02_duplicate-dup1-resend",
+   "s-R02_duplicate-dup1",
+   "s-R02_duplicate-dup2"
+  ],
+  "R03_skip": [
+   "d-R03_skip-r1-503",
+   "d-R03_skip-r1-dup",
+   "d-R03_skip-r1-inj",
+   "d-R03_skip-r1-resend",
+   "s-R03_skip-r1",
+   "s-R03_skip-r2"
+  ],
+  "R04_skip_late": [
+   "s-R04_skip_late-r1"
+  ],
+  "R05_pause": [
+   "s-R05_pause-r1"
+  ],
+  "R06_pause_ask": [
+   "s-R06_pause_ask-pause_no_weeks_sub_p"
+  ],
+  "R07_cancel": [
+   "s-R07_cancel-c1"
+  ],
+  "R08_address": [
+   "s-R08_address-r08-1",
+   "s-R08_address-r08-2"
+  ],
+  "R09_address_late": [
+   "s-R09_address_late-r09_past_cutoff"
+  ],
+  "R10_swap_allergen": [
+   "s-R10_swap_allergen-r10-match-allergen",
+   "s-R10_swap_allergen-r10-no-overlap"
+  ],
+  "R11_swap": [],
+  "R12_whole": [],
+  "R13_missing": [
+   "s-R13_missing-r13a",
+   "s-R13_missing-r13b"
+  ],
+  "R14_spoiled_nophoto": [
+   "s-R14_spoiled_nophoto-r14_clear_spoiled_no"
+  ],
+  "R15_spoiled": [
+   "s-R15_spoiled-r15_clear_pass",
+   "s-R15_spoiled-r15_near_limit",
+   "s-R15_spoiled-r15_over_limit"
+  ],
+  "R99": [
+   "s-R99-r99-merge-avoid",
+   "s-R99-r99-other",
+   "s-R99-r99-spoiled"
+  ]
+ },
+ "uncovered": [
+  "R11_swap",
+  "R12_whole"
+ ]
+}

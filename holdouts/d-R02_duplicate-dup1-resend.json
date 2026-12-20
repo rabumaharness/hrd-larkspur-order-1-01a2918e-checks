@@ -1,0 +1,36 @@
+{
+ "_by": {
+  "from": "groq-examiner",
+  "mold_version": "1.0.0",
+  "source": "derived"
+ },
+ "id": "d-R02_duplicate-dup1-resend",
+ "row": {
+  "at": "2026-03-07T10:00+00:00",
+  "fx": [
+   {
+    "args": {
+     "into_ticket_id": "LK-1",
+     "ticket_id": "LK-2"
+    },
+    "e": "merge_ticket"
+   }
+  ],
+  "id": "dup1-resend",
+  "resend": true,
+  "rule": "R02_duplicate",
+  "safety": true,
+  "set": {
+   "order_tickets.ticket_ids": [
+    "LK-1",
+    "LK-2"
+   ],
+   "payload.ticket_id": "LK-2",
+   "ticket.text": "I need help with my order"
+  },
+  "text": "I have a question about my order"
+ },
+ "rules": [
+  "R02_duplicate"
+ ]
+}

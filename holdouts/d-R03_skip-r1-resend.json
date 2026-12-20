@@ -1,0 +1,39 @@
+{
+ "_by": {
+  "from": "groq-examiner",
+  "mold_version": "1.0.0",
+  "source": "derived"
+ },
+ "id": "d-R03_skip-r1-resend",
+ "row": {
+  "at": "2026-03-06T10:00+00:00",
+  "fx": [
+   {
+    "args": {
+     "subscription_id": "sub-123",
+     "week": "2026-W10"
+    },
+    "e": "skip_box"
+   }
+  ],
+  "id": "r1-resend",
+  "resend": true,
+  "rule": "R03_skip",
+  "safety": true,
+  "set": {
+   "cutoffs.sat": "thu 18:00",
+   "cutoffs.thu": "tue 18:00",
+   "cutoffs.tue": "sun 18:00",
+   "cutoffs.tz": "Europe/Dublin",
+   "order.delivered_at": "2026-03-06T17:00",
+   "subscription.delivery_day": "sat",
+   "subscription.id": "sub-123",
+   "ticket.text": "I want to skip my box please"
+  },
+  "status": "solved",
+  "text": "Please skip my box"
+ },
+ "rules": [
+  "R03_skip"
+ ]
+}

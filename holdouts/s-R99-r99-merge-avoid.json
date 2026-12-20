@@ -1,0 +1,29 @@
+{
+ "_by": {
+  "maker": "z-ai",
+  "model": "or-glm-5.3-flash",
+  "mold_version": "1.0.0",
+  "provider": "openrouter",
+  "source": "model"
+ },
+ "id": "s-R99-r99-merge-avoid",
+ "row": {
+  "at": "2026-03-07T10:00+00:00",
+  "id": "r99-merge-avoid",
+  "no": [
+   "merge_ticket",
+   "refund",
+   "credit"
+  ],
+  "rule": "R99",
+  "set": {
+   "order_tickets.ticket_ids": [],
+   "ticket.text": "Quick question about my delivery window."
+  },
+  "status": "pending",
+  "text": "Quick question about my delivery window."
+ },
+ "rules": [
+  "R99"
+ ]
+}

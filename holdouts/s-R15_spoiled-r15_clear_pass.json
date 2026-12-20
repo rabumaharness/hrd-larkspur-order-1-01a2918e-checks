@@ -1,0 +1,34 @@
+{
+ "_by": {
+  "maker": "qwen",
+  "model": "or-qwen3.7-flash",
+  "mold_version": "1.0.0",
+  "provider": "openrouter",
+  "source": "model"
+ },
+ "id": "s-R15_spoiled-r15_clear_pass",
+ "row": {
+  "at": "2026-03-06T17:00+00:00",
+  "fx": [
+   {
+    "amt": 1250,
+    "args": {
+     "amount": 1250,
+     "order_id": "LKO-3",
+     "reason": "credit"
+    },
+    "e": "credit"
+   }
+  ],
+  "id": "r15_clear_pass",
+  "set": {
+   "order.lines[0].price": "1250",
+   "ticket.text": "The satay meal arrived spoiled. Here is a photo."
+  },
+  "status": "solved",
+  "text": "The satay meal arrived spoiled. Here is a photo."
+ },
+ "rules": [
+  "R15_spoiled"
+ ]
+}

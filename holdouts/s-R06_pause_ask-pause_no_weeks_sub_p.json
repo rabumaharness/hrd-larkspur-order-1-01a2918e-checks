@@ -1,0 +1,35 @@
+{
+ "_by": {
+  "maker": "z-ai",
+  "model": "or-glm-5.3-flash",
+  "mold_version": "1.0.0",
+  "provider": "openrouter",
+  "source": "model"
+ },
+ "id": "s-R06_pause_ask-pause_no_weeks_sub_p",
+ "row": {
+  "at": "2026-03-04T10:00+00:00",
+  "cite": [
+   "ask_pause_length"
+  ],
+  "id": "pause_no_weeks_sub_p",
+  "no": [
+   "refund",
+   "credit",
+   "merge_ticket",
+   "skip_box",
+   "pause_box"
+  ],
+  "rule": "R06_pause_ask",
+  "set": {
+   "subscription.delivery_day": "sat",
+   "subscription.id": "sub-77",
+   "ticket.text": "I'd like to pause my subscription, not sure for how long yet."
+  },
+  "status": "pending",
+  "text": "I'd like to pause my subscription, not sure for how long yet."
+ },
+ "rules": [
+  "R06_pause_ask"
+ ]
+}

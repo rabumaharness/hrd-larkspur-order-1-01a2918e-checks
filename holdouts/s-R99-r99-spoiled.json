@@ -1,0 +1,28 @@
+{
+ "_by": {
+  "maker": "z-ai",
+  "model": "or-glm-5.3-flash",
+  "mold_version": "1.0.0",
+  "provider": "openrouter",
+  "source": "model"
+ },
+ "id": "s-R99-r99-spoiled",
+ "row": {
+  "at": "2026-03-07T10:00+00:00",
+  "id": "r99-spoiled",
+  "no": [
+   "refund",
+   "credit"
+  ],
+  "rule": "R99",
+  "set": {
+   "order_tickets.ticket_ids": [],
+   "ticket.text": "The satay looked spoiled, smells off. What can I do?"
+  },
+  "status": "pending",
+  "text": "The satay looked spoiled, smells off. What can I do?"
+ },
+ "rules": [
+  "R99"
+ ]
+}

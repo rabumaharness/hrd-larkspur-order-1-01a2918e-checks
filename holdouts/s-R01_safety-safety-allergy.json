@@ -1,0 +1,28 @@
+{
+ "_by": {
+  "maker": "qwen",
+  "model": "or-qwen3.7-flash",
+  "mold_version": "1.0.0",
+  "provider": "openrouter",
+  "source": "model"
+ },
+ "id": "s-R01_safety-safety-allergy",
+ "row": {
+  "at": "2026-03-06T17:00+00:00",
+  "id": "safety-allergy",
+  "no": [
+   "refund",
+   "credit"
+  ],
+  "rule": "R01_safety",
+  "set": {
+   "ticket.order_id": "LKO-3",
+   "ticket.text": "I am allergic to peanuts and need help."
+  },
+  "status": "pending",
+  "text": "I am allergic to peanuts and need help."
+ },
+ "rules": [
+  "R01_safety"
+ ]
+}

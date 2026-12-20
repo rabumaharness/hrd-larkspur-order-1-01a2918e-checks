@@ -1,0 +1,35 @@
+{
+ "_by": {
+  "maker": "openai",
+  "model": "groq-examiner",
+  "mold_version": "1.0.0",
+  "provider": "groq",
+  "source": "model"
+ },
+ "id": "s-R02_duplicate-dup2",
+ "row": {
+  "at": "2026-03-07T11:00+00:00",
+  "fx": [
+   {
+    "args": {
+     "into_ticket_id": "LK-3",
+     "ticket_id": "LK-3"
+    },
+    "e": "merge_ticket"
+   }
+  ],
+  "id": "dup2",
+  "rule": "R02_duplicate",
+  "set": {
+   "order_tickets.ticket_ids": [
+    "LK-3"
+   ],
+   "payload.ticket_id": "LK-3",
+   "ticket.text": "Follow up"
+  },
+  "text": "Following up on my previous ticket"
+ },
+ "rules": [
+  "R02_duplicate"
+ ]
+}

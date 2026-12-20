@@ -1,0 +1,32 @@
+{
+ "_by": {
+  "maker": "qwen",
+  "model": "or-qwen3.7-flash",
+  "mold_version": "1.0.0",
+  "provider": "openrouter",
+  "source": "model"
+ },
+ "id": "s-R09_address_late-r09_past_cutoff",
+ "row": {
+  "at": "2026-03-05T19:00+00:00",
+  "id": "r09_past_cutoff",
+  "no": [
+   "update_address"
+  ],
+  "rule": "R09_address_late",
+  "set": {
+   "cutoffs.sat": "thu 18:00",
+   "cutoffs.thu": "tue 18:00",
+   "cutoffs.tue": "sun 18:00",
+   "cutoffs.tz": "Europe/Dublin",
+   "order.delivered_at": "2026-03-06T17:00",
+   "ticket.order_id": "LKO-19",
+   "ticket.ticket_id": "LK-3"
+  },
+  "status": "solved",
+  "text": "I need to change my address for the delivery on March 6th. Please deliver to 123 New Street."
+ },
+ "rules": [
+  "R09_address_late"
+ ]
+}

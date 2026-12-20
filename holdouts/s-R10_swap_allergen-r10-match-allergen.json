@@ -1,0 +1,37 @@
+{
+ "_by": {
+  "maker": "qwen",
+  "model": "or-qwen3.7-flash",
+  "mold_version": "1.0.0",
+  "provider": "openrouter",
+  "source": "model"
+ },
+ "id": "s-R10_swap_allergen-r10-match-allergen",
+ "row": {
+  "at": "2026-03-06T10:00+00:00",
+  "id": "r10-match-allergen",
+  "no": [
+   "refund",
+   "credit"
+  ],
+  "rule": "R10_swap_allergen",
+  "set": {
+   "order.delivered_at": "2026-03-06T17:00",
+   "order.id": "LKO-3",
+   "order.lines[0].allergens": [
+    "peanuts"
+   ],
+   "subscription.allergens": [
+    "peanuts"
+   ],
+   "ticket.order_id": "LKO-3",
+   "ticket.text": "I want to swap my satay meal because it has peanuts and I am allergic.",
+   "ticket.ticket_id": "LK-3"
+  },
+  "status": "solved",
+  "text": "I want to swap my satay meal because it has peanuts and I am allergic."
+ },
+ "rules": [
+  "R10_swap_allergen"
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "_by": {
+  "maker": "qwen",
+  "model": "or-qwen3.7-flash",
+  "mold_version": "1.0.0",
+  "provider": "openrouter",
+  "source": "model"
+ },
+ "id": "s-R14_spoiled_nophoto-r14_clear_spoiled_no",
+ "row": {
+  "at": "2026-03-07T10:00+00:00",
+  "id": "r14_clear_spoiled_no",
+  "no": [
+   "refund",
+   "credit"
+  ],
+  "rule": "R14_spoiled_nophoto",
+  "set": {
+   "payload.order_id": "LKO-3",
+   "payload.ticket_id": "LK-3",
+   "ticket.order_id": "LKO-3",
+   "ticket.text": "The satay meal arrived spoiled and rotten. I have not taken any photos of it.",
+   "ticket.ticket_id": "LK-3"
+  },
+  "status": "pending",
+  "text": "The satay meal arrived spoiled and rotten. I have not taken any photos of it."
+ },
+ "rules": [
+  "R14_spoiled_nophoto"
+ ]
+}
