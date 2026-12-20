@@ -1,0 +1,36 @@
+{
+ "_by": {
+  "maker": "openai",
+  "model": "groq-examiner",
+  "mold_version": "1.1.0",
+  "provider": "groq",
+  "source": "model"
+ },
+ "id": "s-R13_missing-r13c",
+ "row": {
+  "at": "2026-03-06T17:30+00:00",
+  "fx": [
+   {
+    "amt": 30000,
+    "args": {
+     "amount": 30000,
+     "idempotency_key": "office-R13_missing-3",
+     "order_id": "LKO-19",
+     "reason": "refund"
+    },
+    "e": "refund"
+   }
+  ],
+  "id": "r13c",
+  "rule": "R13_missing",
+  "set": {
+   "order.lines[0].price": "300.00",
+   "ticket.text": "Missing items, the burger didn't arrive"
+  },
+  "status": "solved",
+  "text": "Missing items, the burger didn't arrive"
+ },
+ "rules": [
+  "R13_missing"
+ ]
+}

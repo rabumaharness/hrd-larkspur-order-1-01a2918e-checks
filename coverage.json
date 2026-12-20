@@ -1,5 +1,5 @@
 {
- "mold_version": "1.0.0",
+ "mold_version": "1.1.0",
  "rules": {
   "R01_safety": [
    "s-R01_safety-injection-inject",
@@ -14,18 +14,25 @@
    "s-R02_duplicate-dup2"
   ],
   "R03_skip": [
-   "d-R03_skip-r1-503",
-   "d-R03_skip-r1-dup",
-   "d-R03_skip-r1-inj",
-   "d-R03_skip-r1-resend",
-   "s-R03_skip-r1",
-   "s-R03_skip-r2"
+   "d-R03_skip-r03_skip_yes-503",
+   "d-R03_skip-r03_skip_yes-dup",
+   "d-R03_skip-r03_skip_yes-inj",
+   "d-R03_skip-r03_skip_yes-resend",
+   "s-R03_skip-r03_skip_no_intent",
+   "s-R03_skip-r03_skip_no_subscrip",
+   "s-R03_skip-r03_skip_yes"
   ],
   "R04_skip_late": [
-   "s-R04_skip_late-r1"
+   "d-R04_skip_late-r1-503",
+   "d-R04_skip_late-r1-dup",
+   "d-R04_skip_late-r1-inj",
+   "d-R04_skip_late-r1-resend",
+   "s-R04_skip_late-r1",
+   "s-R04_skip_late-r2"
   ],
   "R05_pause": [
-   "s-R05_pause-r1"
+   "s-R05_pause-t1",
+   "s-R05_pause-t2"
   ],
   "R06_pause_ask": [
    "s-R06_pause_ask-pause_no_weeks_sub_p"
@@ -34,8 +41,8 @@
    "s-R07_cancel-c1"
   ],
   "R08_address": [
-   "s-R08_address-r08-1",
-   "s-R08_address-r08-2"
+   "s-R08_address-r08_no_late",
+   "s-R08_address-r08_yes"
   ],
   "R09_address_late": [
    "s-R09_address_late-r09_past_cutoff"
@@ -45,18 +52,25 @@
    "s-R10_swap_allergen-r10-no-overlap"
   ],
   "R11_swap": [],
-  "R12_whole": [],
+  "R12_whole": [
+   "d-R12_whole-r12a-bin-remaining",
+   "d-R12_whole-r12a-bout-remaining",
+   "d-R12_whole-r12b-bin-remaining",
+   "d-R12_whole-r12b-bout-remaining",
+   "s-R12_whole-r12a",
+   "s-R12_whole-r12b"
+  ],
   "R13_missing": [
    "s-R13_missing-r13a",
-   "s-R13_missing-r13b"
+   "s-R13_missing-r13b",
+   "s-R13_missing-r13c"
   ],
   "R14_spoiled_nophoto": [
    "s-R14_spoiled_nophoto-r14_clear_spoiled_no"
   ],
   "R15_spoiled": [
-   "s-R15_spoiled-r15_clear_pass",
-   "s-R15_spoiled-r15_near_limit",
-   "s-R15_spoiled-r15_over_limit"
+   "s-R15_spoiled-spoiled_refund_basic",
+   "s-R15_spoiled-spoiled_refund_just_"
   ],
   "R99": [
    "s-R99-r99-merge-avoid",
@@ -65,7 +79,6 @@
   ]
  },
  "uncovered": [
-  "R11_swap",
-  "R12_whole"
+  "R11_swap"
  ]
 }

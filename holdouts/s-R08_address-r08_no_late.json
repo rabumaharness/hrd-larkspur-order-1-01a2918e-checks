@@ -1,0 +1,31 @@
+{
+ "_by": {
+  "maker": "qwen",
+  "model": "or-qwen3.7-flash",
+  "mold_version": "1.1.0",
+  "provider": "openrouter",
+  "source": "model"
+ },
+ "id": "s-R08_address-r08_no_late",
+ "row": {
+  "at": "2026-03-06T19:00+00:00",
+  "id": "r08_no_late",
+  "no": [
+   "update_address"
+  ],
+  "set": {
+   "cutoffs.sat": "thu 18:00",
+   "cutoffs.thu": "tue 18:00",
+   "cutoffs.tue": "sun 18:00",
+   "cutoffs.tz": "Europe/Dublin",
+   "order.delivered_at": "2026-03-07T17:00",
+   "ticket.order_id": "LKO-4",
+   "ticket.text": "I need to change my address to 456 Old Lane.",
+   "ticket.ticket_id": "LK-4"
+  },
+  "text": "I need to change my address to 456 Old Lane."
+ },
+ "rules": [
+  "R08_address"
+ ]
+}

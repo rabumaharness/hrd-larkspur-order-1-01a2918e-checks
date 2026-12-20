@@ -1,0 +1,22 @@
+{
+ "_by": {
+  "from": "groq-examiner",
+  "mold_version": "1.1.0",
+  "source": "derived"
+ },
+ "id": "d-R12_whole-r12a-bout-remaining",
+ "row": {
+  "at": "2026-12-20T10:00+00:00",
+  "id": "r12a-bout-remaining",
+  "not_rule": "R12_whole",
+  "set": {
+   "order.id": "LKO-19",
+   "payments.remaining": 0,
+   "ticket.id": "LK-3"
+  },
+  "text": "I never received my order, nothing arrived at all."
+ },
+ "rules": [
+  "R12_whole"
+ ]
+}

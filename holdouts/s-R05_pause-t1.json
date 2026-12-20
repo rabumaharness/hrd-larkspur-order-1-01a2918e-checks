@@ -1,0 +1,34 @@
+{
+ "_by": {
+  "maker": "openai",
+  "model": "groq-examiner",
+  "mold_version": "1.1.0",
+  "provider": "groq",
+  "source": "model"
+ },
+ "id": "s-R05_pause-t1",
+ "row": {
+  "at": "2026-04-01T10:00+01:00",
+  "fx": [
+   {
+    "args": {
+     "subscription_id": "sub-123",
+     "until_week": "2026-W15"
+    },
+    "e": "pause_box"
+   }
+  ],
+  "id": "t1",
+  "rule": "R05_pause",
+  "set": {
+   "subscription.delivery_day": "thu",
+   "subscription.id": "sub-123",
+   "ticket.text": "Please pause my box for 3 weeks"
+  },
+  "status": "solved",
+  "text": "Please pause my box for 3 weeks"
+ },
+ "rules": [
+  "R05_pause"
+ ]
+}

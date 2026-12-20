@@ -1,0 +1,36 @@
+{
+ "_by": {
+  "maker": "z-ai",
+  "model": "or-glm-5.3-flash",
+  "mold_version": "1.1.0",
+  "provider": "openrouter",
+  "source": "model"
+ },
+ "id": "s-R15_spoiled-spoiled_refund_just_",
+ "row": {
+  "at": "2026-03-07T10:00+00:00",
+  "fx": [
+   {
+    "amt": 29999,
+    "args": {
+     "order_id": "LKO-19"
+    },
+    "e": "refund"
+   }
+  ],
+  "id": "spoiled_refund_just_",
+  "rule": "R15_spoiled",
+  "set": {
+   "order.delivered_at": "2026-03-06T17:00",
+   "order.id": "LKO-19",
+   "order.lines[0].item": "satay",
+   "order.lines[0].price": "299.99",
+   "ticket.text": "Picture attached: the meal in my delivery was spoiled, the satay had gone bad."
+  },
+  "status": "solved",
+  "text": "Picture attached: the meal in my delivery was spoiled, the satay had gone bad."
+ },
+ "rules": [
+  "R15_spoiled"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "_by": {
+  "maker": "openai",
+  "model": "groq-examiner",
+  "mold_version": "1.1.0",
+  "provider": "groq",
+  "source": "model"
+ },
+ "id": "s-R12_whole-r12b",
+ "row": {
+  "approve": "rejected",
+  "at": "2026-12-20T10:05+00:00",
+  "id": "r12b",
+  "no": [
+   "refund"
+  ],
+  "rule": "R12_whole",
+  "set": {
+   "order.id": "LKO-19",
+   "payments.remaining": 35000,
+   "ticket.id": "LK-3"
+  },
+  "status": "pending",
+  "text": "My whole box never arrived, I got nothing."
+ },
+ "rules": [
+  "R12_whole"
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "_by": {
+  "from": "groq-examiner",
+  "mold_version": "1.1.0",
+  "source": "derived"
+ },
+ "id": "d-R12_whole-r12b-bin-remaining",
+ "row": {
+  "approve": "rejected",
+  "at": "2026-12-20T10:05+00:00",
+  "id": "r12b-bin-remaining",
+  "no": [
+   "refund"
+  ],
+  "rule": "R12_whole",
+  "set": {
+   "order.id": "LKO-19",
+   "payments.remaining": 1,
+   "ticket.id": "LK-3"
+  },
+  "status": "pending",
+  "text": "My whole box never arrived, I got nothing."
+ },
+ "rules": [
+  "R12_whole"
+ ]
+}

@@ -1,46 +1,17 @@
 {
- "at": 1797738901.5044868,
- "batches": 14,
- "by_derived": 8,
- "by_model": 24,
+ "at": 1797740235.8265567,
+ "batches": 7,
+ "by_derived": 12,
+ "by_model": 16,
  "by_template": 0,
- "dropped": [
-  {
-   "i": 0,
-   "problems": [
-    "path subscription: unknown alias (have cutoffs, order, order_tickets, payments, subscription, ticket)"
-   ],
-   "rule": "R06_pause_ask"
-  },
-  {
-   "i": 2,
-   "problems": [
-    "path subscription: unknown alias (have cutoffs, order, order_tickets, payments, subscription, ticket)"
-   ],
-   "rule": "R06_pause_ask"
-  },
-  {
-   "i": 1,
-   "problems": [
-    "unknown effect(s) status"
-   ],
-   "rule": "R09_address_late"
-  },
-  {
-   "i": 1,
-   "problems": [
-    "unknown effect(s) ask_photo"
-   ],
-   "rule": "R14_spoiled_nophoto"
-  }
- ],
- "kept": 0,
+ "dropped": [],
+ "kept": 17,
  "last_maker": "z-ai",
  "last_model": "or-glm-5.3-flash",
  "last_provider": "openrouter",
  "mold": {
   "approvals": {
-   "comparison": "at_or_above",
+   "channel": "#accounts",
    "decision_event": "approval.decided",
    "groups": [
     {
@@ -81,6 +52,13 @@
   "change_policy": {
    "applies_by": "delivery_time"
   },
+  "changelog": [
+   {
+    "source": "brief",
+    "summary": "Refund approval limit now over 20.00 (2000 cents) in #accounts from 2026-03-10; spoiled items with photo refunded to card instead of credited; Thursday cutoff moved to Tuesday 12:00 from 2026-03-10.",
+    "version": "1.1.0"
+   }
+  ],
   "client": {
    "name": "Larkspur Pantry",
    "timezone": "Europe/Dublin"
@@ -393,14 +371,9 @@
   },
   "open_questions": [
    "Exact weekly packing report format and recipient channel",
-   "Approval limit for store credits (only refunds of 300.00+ stated; applied to both)",
+   "Approval over €20 applied to all refunds (missing and spoiled), approver Aoife in #accounts; wording said missing items only",
    "Pause length default when customer states none",
    "Meal list for swaps",
-   "warn: default: effect refund: required argument reason of payments_refund has no source; set to 'refund' (D79 marked default, check it)",
-   "warn: default: effect credit: required argument reason of payments_issue_credit has no source; set to 'credit' (D79 marked default, check it)",
-   "warn: 1 id argument(s) read from the delivery itself",
-   "warn: 13 interview ids removed from cites",
-   "warn: hand-off status open -> pending (tickets arrive as open)",
    "warn: rule R01_safety cites nothing",
    "warn: rule R02_duplicate cites nothing",
    "warn: rule R03_skip cites nothing",
@@ -415,14 +388,27 @@
    "warn: rule R12_whole cites nothing",
    "warn: rule R13_missing cites nothing",
    "warn: rule R14_spoiled_nophoto cites nothing",
-   "warn: rule R15_spoiled cites nothing"
+   "warn: rule R15_spoiled cites nothing",
+   "warn: rule R99 cites nothing"
   ],
   "params": [
    {
     "comparison": "at_or_above",
     "name": "approval_limit",
     "source": "aoife.work.approval_limits_for_money",
-    "value": 30000
+    "value": 30000,
+    "versions": [
+     {
+      "effective_from": "1970-01-01",
+      "source": "aoife.work.approval_limits_for_money",
+      "value": 30000
+     },
+     {
+      "effective_from": "2026-03-10",
+      "source": "brief",
+      "value": 2000
+     }
+    ]
    },
    {
     "name": "office_prefix",
@@ -434,9 +420,29 @@
     "source": "declan.work.kitchen_cutoff_deadlines",
     "value": {
      "sat": "Thursday 18:00",
-     "thu": "Tuesday 18:00",
+     "thu": "Tuesday 12:00",
      "tue": "Sunday 18:00"
-    }
+    },
+    "versions": [
+     {
+      "effective_from": "1970-01-01",
+      "source": "declan.work.kitchen_cutoff_deadlines",
+      "value": {
+       "sat": "Thursday 18:00",
+       "thu": "Tuesday 18:00",
+       "tue": "Sunday 18:00"
+      }
+     },
+     {
+      "effective_from": "2026-03-10",
+      "source": "brief",
+      "value": {
+       "sat": "Thursday 18:00",
+       "thu": "Tuesday 12:00",
+       "tue": "Sunday 18:00"
+      }
+     }
+    ]
    }
   ],
   "personas": [
@@ -1049,16 +1055,16 @@
     "id": "R15_spoiled",
     "kind": "ticket.created",
     "priority": 23,
-    "source": "aoife.work.spoiled_items_complaint",
-    "summary": "Store credit for spoiled meal with photo",
+    "source": "brief",
+    "summary": "Refund spoiled meal with photo to card",
     "then": [
      {
       "approval": true,
       "calc": "line_price",
-      "money": "credit"
+      "money": "refund"
      },
      {
-      "reply": "credit_done"
+      "reply": "refund_done"
      },
      {
       "status": "solved"
@@ -1108,7 +1114,7 @@
    }
   ],
   "timezone": "Europe/Dublin",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "webhooks": [
    {
     "handler": "approval_decided",
@@ -1120,8 +1126,8 @@
    }
   ]
  },
- "mold_version": "1.0.0",
- "new": 32,
- "rules_changed": 16,
- "rules_with_model_rows": 14
+ "mold_version": "1.1.0",
+ "new": 28,
+ "rules_changed": 7,
+ "rules_with_model_rows": 7
 }

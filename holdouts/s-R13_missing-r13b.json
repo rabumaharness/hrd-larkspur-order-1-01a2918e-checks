@@ -2,47 +2,24 @@
  "_by": {
   "maker": "openai",
   "model": "groq-examiner",
-  "mold_version": "1.0.0",
+  "mold_version": "1.1.0",
   "provider": "groq",
   "source": "model"
  },
  "id": "s-R13_missing-r13b",
  "row": {
-  "approve": "pending",
-  "at": "2026-03-06T17:00+00:00",
+  "at": "2026-03-06T17:30+00:00",
   "id": "r13b",
+  "no": [
+   "refund"
+  ],
   "rule": "R13_missing",
   "set": {
-   "order.address": "(hidden)",
-   "order.customer": "cust-lko-19",
-   "order.delivered_at": "2026-03-06T17:00",
-   "order.final_sale": false,
-   "order.gift_card": false,
-   "order.id": "LKO-19",
-   "order.lines[0].item": "satay",
-   "order.lines[0].kind": "meal",
-   "order.lines[0].price": "300.00",
-   "order.lines[0].qty": 1,
-   "order.total": 5900,
-   "order.tz": "Europe/Dublin",
-   "payments.credited": 0,
-   "payments.order_id": "LMO-3",
-   "payments.paid": 3711,
-   "payments.refunded": 0,
-   "payments.remaining": 3711,
-   "ticket.channel": "email",
-   "ticket.customer": "cust-lko-3",
-   "ticket.id": "LK-3",
-   "ticket.kind": "message",
-   "ticket.merged_into": "",
-   "ticket.order_id": "LKO-3",
-   "ticket.replies": 1,
-   "ticket.status": "pending",
-   "ticket.text": "The whole order didn't arrive, I need a refund for the missing items worth $300.00.",
-   "ticket.ticket_id": "LK-3"
+   "order.lines[0].price": "350.00",
+   "ticket.text": "Missing items, the steak is not here"
   },
   "status": "pending",
-  "text": "I am missing items worth $300.00 from my order."
+  "text": "Missing items, the steak is not here"
  },
  "rules": [
   "R13_missing"
